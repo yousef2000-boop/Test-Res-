@@ -1,0 +1,5 @@
+{
+  "name": "ML Model Deployer Helper",
+  "description": "A tool to convert raw Python ML scripts into deployable FastAPI applications for Render.com, utilizing Gemini to refactor code and generate configuration files.",
+  "requestFramePermissions": []
+}
